@@ -1,0 +1,19 @@
+{
+  "name": "day1-application",
+  "version": "1.0.0",
+  "description": "a basic app for deploy",
+  "keywords": [
+    "node"
+  ],
+  "license": "ISC",
+  "author": "Sri Krishn Batkeeri",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0"
+  }
+}
