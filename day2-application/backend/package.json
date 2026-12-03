@@ -1,0 +1,16 @@
+{
+  "name": "day2-application",
+  "version": "1.0.0",
+  "description": "day 2 practice of both frontend and backend",
+  "keywords": [
+    "node.js",
+    "react.js"
+  ],
+  "license": "ISC",
+  "author": "Sri Krishna Batkeeri",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
